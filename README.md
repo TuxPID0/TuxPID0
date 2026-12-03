@@ -1,6 +1,6 @@
 # Denis Sebastian Stîrlea (TuxPID0)
 
-Aspiring Tier 1 SOC Analyst | Blue Team | Threat Detection, Alert Triage & Incident Response | SIEM Monitoring
+Aspiring Tier 1 SOC Analyst | Blue Team | Alert Triage & Incident Response | SIEM (Splunk), Sysmon & Wireshark
 
 [Blog](https://tuxpid0.github.io) | [LinkedIn](https://www.linkedin.com/in/denis-sebastian-stirlea/) | [TryHackMe](https://tryhackme.com/p/TuxW) | [Email](mailto:denis.stirlea@proton.me)
 
@@ -8,7 +8,7 @@ Aspiring Tier 1 SOC Analyst | Blue Team | Threat Detection, Alert Triage & Incid
 
 ## Overview
 
-High school student and self-taught security practitioner focused on defensive operations, SIEM log analysis, and incident triage. Ranked **#29 / 1,627** teams globally in the TryHackMe *Downtime* SOC competition.
+High school student and self-taught security practitioner focused on defensive operations, SIEM log analysis, and incident triage.
 
 - **Current Path:** Google Cybersecurity Certificate -> TryHackMe SOC Level 1 -> CompTIA Security+ -> HTB CDSA
 
